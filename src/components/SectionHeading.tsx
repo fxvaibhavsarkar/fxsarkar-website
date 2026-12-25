@@ -8,7 +8,7 @@ export function SectionHeading({
   desc,
   align = "left",
 }: {
-  kicker: string;
+  kicker: ReactNode;
   title: string;
   highlight?: string;
   desc?: ReactNode;

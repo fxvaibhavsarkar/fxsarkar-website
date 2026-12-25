@@ -170,7 +170,7 @@ export default function CoursePage() {
                 <Image src="/images/gen-portfolio-journal.jpg" alt="Trading journal and gold chart analysis" fill sizes="(max-width: 1024px) 92vw, 40vw" className="object-cover opacity-80" />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-[#0a0a0a]/25 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-6 sm:p-7">
-                  <p className="text-[9px] font-semibold uppercase tracking-[0.24em] text-[#ebbc4f]">FXSarKar Philosophy</p>
+                  <p className="text-[9px] font-semibold uppercase tracking-[0.24em] text-[#ebbc4f]"><span className="normal-case">FXSarKar</span> Philosophy</p>
                   <p className="mt-2 font-serif text-2xl italic text-[#f2f2f2] sm:text-3xl">“Risk first. Profit second.”</p>
                 </div>
               </div>
@@ -399,13 +399,13 @@ export default function CoursePage() {
         </div>
       </section>
 
-      {/* WHY FXSARKAR */}
+      {/* WHY FXSarKar */}
       <section className="border-y border-white/[0.06] bg-[#0e0d0c] py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <Reveal>
             <SectionHeading
               align="center"
-              kicker="Why FXSarKar"
+              kicker={<>Why <span className="normal-case">FXSarKar</span></>}
               title="More than lessons."
               highlight="A trading mindset."
               desc="Education built around process, discipline and independent thinking — not signals, hype or false promises."

@@ -44,7 +44,7 @@ export default function AboutPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a]/75 via-transparent to-transparent" />
               </div>
               <div className="border-t border-[#ebbc4f]/20 bg-[#100f0d] px-6 py-5">
-                <p className="text-[9px] uppercase tracking-[0.22em] text-[#ebbc4f]">Founder · FXSarKar</p>
+                <p className="text-[9px] uppercase tracking-[0.22em] text-[#ebbc4f]">Founder · <span className="normal-case">FXSarKar</span></p>
                 <p className="mt-1 font-serif text-2xl text-[#f2f2f2]">Vaibhav SarKar</p>
                 <p className="mt-1 text-[0.82rem] text-[#a9a397]">Independent Forex Trader &amp; Market Analyst</p>
               </div>

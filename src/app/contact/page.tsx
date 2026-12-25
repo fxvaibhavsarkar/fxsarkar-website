@@ -42,7 +42,7 @@ export default function ContactPage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-transparent" />
               <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8">
-                <p className="text-[10px] uppercase tracking-[0.22em] text-[#ebbc4f]">Founder – FXSarKar</p>
+                <p className="text-[10px] uppercase tracking-[0.22em] text-[#ebbc4f]">Founder – <span className="normal-case">FXSarKar</span></p>
                 <p className="mt-2 font-serif text-3xl text-[#f2f2f2] sm:text-4xl">Vaibhav SarKar</p>
                 <p className="mt-1 text-[0.85rem] text-[#b9b3a4]">Independent Forex Trader &amp; Market Analyst</p>
               </div>

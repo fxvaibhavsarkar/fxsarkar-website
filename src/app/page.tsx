@@ -100,7 +100,7 @@ export default function Home() {
 
         <div className="relative mx-auto flex min-h-[calc(100svh-76px)] max-w-7xl items-center px-5 pb-12 pt-10 sm:px-8 lg:py-14">
           <div className="max-w-xl">
-            <p className="section-kicker fade-up"><CandleMark /><span>Vaibhav SarKar · Founder of FXSarKar</span></p>
+            <p className="section-kicker fade-up"><CandleMark /><span>Vaibhav SarKar · Founder of <span className="normal-case">FXSarKar</span></span></p>
             <h1 className="fade-up delay-1 mt-5 font-serif text-[2.5rem] leading-[1.04] tracking-[-0.02em] sm:text-5xl lg:text-[3.75rem] xl:text-[4.1rem]">
               Master The Market.
               <br />
@@ -189,7 +189,7 @@ export default function Home() {
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0a0a0a]/55 via-transparent to-transparent" />
                 </div>
                 <div className="px-3 pb-2 pt-4">
-                  <p className="text-[9px] font-semibold uppercase tracking-[0.22em] text-[#ebbc4f]">Founder · FXSarKar</p>
+                  <p className="text-[9px] font-semibold uppercase tracking-[0.22em] text-[#ebbc4f]">Founder · <span className="normal-case">FXSarKar</span></p>
                   <p className="mt-1 font-serif text-2xl text-[#f5f2ea]">Vaibhav SarKar</p>
                   <p className="mt-1 text-[0.82rem] text-[#b9b3a4]">Independent Forex Trader &amp; Market Analyst</p>
                 </div>
@@ -496,7 +496,7 @@ export default function Home() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#090807] via-[#090807]/25 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-6 sm:p-7">
-                  <p className="text-[10px] uppercase tracking-[0.22em] text-[#ebbc4f]">FXSarKar · Vaibhav SarKar</p>
+                  <p className="text-[10px] uppercase tracking-[0.22em] text-[#ebbc4f]"><span className="normal-case">FXSarKar</span> · Vaibhav SarKar</p>
                   <p className="mt-1.5 font-serif text-2xl text-[#f5f2ea]">Trade with precision, win with patience.</p>
                 </div>
               </div>
