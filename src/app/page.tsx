@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -70,10 +71,21 @@ const marketStudies = [
   },
 ];
 
+export const metadata: Metadata = {
+  title: "Vaibhav SarKar | FXSarKar — Independent Forex Trader & Market Analyst",
+  description:
+    "Official portfolio of Vaibhav SarKar, Founder of FXSarKar. Live XAUUSD Gold chart, Smart Money Concepts, 1H/5M/1M trading strategy, trade journal and mentorship.",
+  alternates: {
+    canonical: "/",
+  },
+};
+
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#070707] text-[#f5f2ea]">
       <SiteHeader />
+
+      <main>
 
       {/* 1. HERO */}
       <section id="hero" className="relative overflow-hidden bg-[#070707] pt-[76px]">
@@ -554,6 +566,7 @@ export default function Home() {
           </Reveal>
         </div>
       </section>
+      </main>
 
       <SiteFooter />
       <FloatingConnect />

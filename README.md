@@ -82,3 +82,12 @@ function doPost(e) {
 ```env
 GOOGLE_SHEET_WEBHOOK_URL=https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec
 ```
+
+## SEO & Google Search Indexing
+
+This project includes `sitemap.xml`, `robots.txt`, Web App `manifest.webmanifest`, Open Graph / Twitter metadata, and Schema.org JSON-LD (`WebSite`, `Organization`, `Person` for **Vaibhav SarKar / FXSarKar**, and `Course` on `/course`).
+
+To appear on Google Search for **"FXSarKar"** and **"Vaibhav SarKar"**:
+1. Deploy the site to a public URL (e.g. `https://fxsarkar.com` or your Vercel production domain) and set `NEXT_PUBLIC_SITE_URL` in your environment variables if not using `fxsarkar.com`.
+2. Open [Google Search Console](https://search.google.com/search-console), add your site property, and verify ownership (you can set `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` in `.env.local` / Vercel env vars).
+3. Submit `sitemap.xml` (`https://your-domain/sitemap.xml`) and use **URL Inspection → Request Indexing** on `/` and `/course`.

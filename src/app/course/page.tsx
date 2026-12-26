@@ -30,11 +30,57 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { FloatingConnect } from "@/components/FloatingConnect";
 import { curriculum } from "@/data/program";
 import { identity } from "@/lib/content";
+import { getSiteUrl } from "@/lib/site-url";
+
+const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
-  title: "Forex Mastery Program | FXSarKar",
+  title: "Forex Mastery Program",
   description:
     "A structured 48-class live online Forex education and mentorship program by Vaibhav SarKar, Founder of FXSarKar. Learn price action, fundamentals, risk management and a repeatable process.",
+  keywords: [
+    "FXSarKar course",
+    "Forex Mastery Program",
+    "Vaibhav SarKar mentorship",
+    "Forex trading course",
+    "Smart Money Concepts course",
+  ],
+  alternates: {
+    canonical: "/course",
+  },
+  openGraph: {
+    title: "Forex Mastery Program | FXSarKar — Vaibhav SarKar",
+    description:
+      "48 live online classes over 8 weeks by Vaibhav SarKar (FXSarKar). Learn market foundations, fundamentals, price action and risk management.",
+    url: `${siteUrl}/course`,
+    type: "website",
+    images: ["/images/gen-course-mentorship.jpg"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Forex Mastery Program | FXSarKar — Vaibhav SarKar",
+    description:
+      "Structured 8-week live Forex education & mentorship program by Vaibhav SarKar.",
+    images: ["/images/gen-course-mentorship.jpg"],
+  },
+};
+
+const courseJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Course",
+  name: "Forex Mastery Program",
+  description:
+    "A structured 48-class live online Forex education and mentorship program by Vaibhav SarKar, Founder of FXSarKar.",
+  url: `${siteUrl}/course`,
+  provider: {
+    "@type": "Organization",
+    name: "FXSarKar",
+    sameAs: siteUrl,
+  },
+  instructor: {
+    "@type": "Person",
+    name: "Vaibhav SarKar",
+  },
 };
 
 const stats = [
@@ -128,6 +174,10 @@ const faqs = [
 export default function CoursePage() {
   return (
     <div className="min-h-screen bg-[#0a0a0a] text-[#f2f2f2]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(courseJsonLd) }}
+      />
       <SiteHeader />
 
       {/* HERO */}
